@@ -127,6 +127,19 @@ h1{font-size:clamp(2.7rem,6vw,5.1rem);font-weight:800;line-height:.98}
 .passos li:not(:last-child)::after{content:"";position:absolute;top:22px;left:46px;right:0;height:2px;background:var(--cobalto)}
 .passos p{color:var(--suave);margin-top:8px}
 
+/* contratação */
+.contratar{background:#F1EFE9}
+.contratar .cabecalho{max-width:760px;margin-bottom:42px}
+.plano{max-width:620px;background:#fff;border:1px solid #11111118;border-radius:24px;padding:36px;box-shadow:0 24px 55px -38px #0008}
+.plano .etiqueta{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#57544E}
+.plano .preco{font:800 clamp(2.8rem,7vw,4.6rem)/1 var(--display);margin:14px 0 8px}
+.plano .descricao{color:var(--suave);margin-bottom:22px}
+.plano ul{list-style:none;display:grid;gap:10px;margin:22px 0 28px}
+.plano li::before{content:"✓";font-weight:800;margin-right:10px}
+.plano .btn{background:#111;color:#fff;text-align:center}
+.plano small{display:block;color:var(--suave);margin-top:14px}
+@media(max-width:600px){.plano{padding:26px 22px}}
+
 /* dúvidas */
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
 details{border-bottom:2px solid var(--nevoa)}
@@ -279,6 +292,7 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
       <a href="#servicos">Serviços</a>
       <a href="#projetos">Projetos</a>
       <a href="#processo">Como funciona</a>
+      <a href="#contratar">Contratar</a>
       <a href="#duvidas">Dúvidas</a>
       <a class="btn btn-sol" href="#contato">Pedir orçamento</a>
     </nav>
@@ -304,6 +318,7 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
     <p class="lead">Criação de sites em Goiânia: a Nexus Digital faz sites rápidos e marcantes, no computador e no celular.</p>
     <div class="acoes">
       <a class="btn btn-sol" href="#contato">Pedir orçamento</a>
+      <a class="btn btn-linha" href="#contratar">Contratar site</a>
       <a class="btn btn-linha" href="#projetos">Ver projetos</a>
     </div>
   </div>
@@ -426,6 +441,28 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
       <li><h3>Construção</h3><p>Transformamos o design aprovado em um site rápido e testado no celular e no computador.</p></li>
       <li><h3>Publicação</h3><p>Colocamos no ar no seu domínio e mostramos como pedir atualizações.</p></li>
     </ol>
+  </div>
+</section>
+
+<section class="contratar" id="contratar">
+  <div class="wrap">
+    <div class="cabecalho">
+      <h2>Seu próximo passo começa aqui</h2>
+      <p class="intro">Tenha um site profissional para apresentar sua empresa, destacar seus serviços e facilitar o contato com seus clientes.</p>
+    </div>
+    <article class="plano">
+      <p class="etiqueta">Criação de site</p>
+      <p class="preco">R$ 800,00</p>
+      <p class="descricao">Pagamento pela criação do seu site, conforme o escopo combinado na proposta.</p>
+      <ul>
+        <li>Design personalizado para sua empresa</li>
+        <li>Versão adaptada para celular e computador</li>
+        <li>Botões de contato e estrutura para o Google</li>
+        <li>Publicação após aprovação do projeto</li>
+      </ul>
+      <a class="btn" href="https://www.asaas.com/000/c/h4dwnl2n95k53voy" target="_blank" rel="noopener noreferrer">Contratar e pagar com segurança</a>
+      <small>O pagamento é processado em uma página segura do Asaas. Confira os dados e o valor antes de confirmar.</small>
+    </article>
   </div>
 </section>
 
