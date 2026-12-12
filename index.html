@@ -270,7 +270,20 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
 .forma a{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:920px){.hero{min-height:720px}}
 </style>
-</head>
+<style>
+#menu-toggle,.carga{display:none}
+.plano .suporte{padding:16px 0;border-top:1px solid #ddd;margin:16px 0;color:#252525}
+.plano .suporte a{display:block;margin-top:8px;color:#1D2BB8;font-weight:600}
+@media(max-width:1080px){
+#menu-toggle{display:flex;align-items:center;gap:10px;background:#111;color:white;font:600 15px var(--display);border:0;padding:12px 16px;border-radius:24px;cursor:pointer}
+#menu-toggle:after{content:'+';font-size:20px;line-height:1}
+#menu-toggle[aria-expanded=true]:after{content:'−'}
+#principal{display:none;position:absolute;top:100%;left:0;right:0;background:#F4F2ED;padding:10px 6vw 22px;box-shadow:0 15px 20px #0001;max-height:75vh;overflow:auto}
+#menu-toggle[aria-expanded=true]+#principal{display:block}
+#principal a:not(.btn){display:block;padding:13px 0;border-bottom:1px solid #1112}
+#principal .btn{margin-top:14px}
+}
+</style><style>@media(max-width:920px){.hero{padding-bottom:calc(min(69vw,432px) + 104px);min-height:0}.hero .acoes .btn{padding:12px 16px}.hero h1{font-size:clamp(2rem,9vw,4rem)}}</style></head>
 <body>
 <div class="carga" aria-hidden="true">
   <div class="nucleo">
@@ -288,7 +301,7 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
       <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 25V7l18 18V7" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><circle cx="25" cy="7" r="4.5" fill="#FFC53D"/><circle cx="7" cy="25" r="3.5" fill="currentColor"/></svg>
       Nexus Digital
     </a>
-    <nav aria-label="Principal">
+    <button id="menu-toggle" aria-controls="principal" aria-expanded="false">Menu</button><nav id="principal" aria-label="Principal">
       <a href="#servicos">Serviços</a>
       <a href="#projetos">Projetos</a>
       <a href="#processo">Como funciona</a>
@@ -314,11 +327,11 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
     <div class="peca fone"><div class="vidro"><iframe data-vista="celular" tabindex="-1" scrolling="no" title=""></iframe></div><i></i></div>
   </div>
   <div class="wrap">
-    <h1>Feito para<br>ser lembrado</h1>
-    <p class="lead">Criação de sites em Goiânia: a Nexus Digital faz sites rápidos e marcantes, no computador e no celular.</p>
+    <h1>Sites para<br>seu negócio</h1>
+    <p class="lead">Criamos sites em Goiânia para apresentar seus serviços e receber pedidos de orçamento pelo WhatsApp.</p>
     <div class="acoes">
       <a class="btn btn-sol" href="#contato">Pedir orçamento</a>
-      <a class="btn btn-linha" href="#contratar">Contratar site</a>
+
       <a class="btn btn-linha" href="#projetos">Ver projetos</a>
     </div>
   </div>
@@ -447,20 +460,20 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
 <section class="contratar" id="contratar">
   <div class="wrap">
     <div class="cabecalho">
-      <h2>Seu próximo passo começa aqui</h2>
+      <h2>Quanto custa o seu site?</h2>
       <p class="intro">Tenha um site profissional para apresentar sua empresa, destacar seus serviços e facilitar o contato com seus clientes.</p>
     </div>
     <article class="plano">
       <p class="etiqueta">Criação de site</p>
       <p class="preco">R$ 800,00</p>
-      <p class="descricao">Pagamento pela criação do seu site, conforme o escopo combinado na proposta.</p>
+      <p class="descricao">Valor da criação conforme a proposta. Antes de pagar, confirme com a Nexus o que está incluído e o prazo de entrega.</p>
       <ul>
         <li>Design personalizado para sua empresa</li>
         <li>Versão adaptada para celular e computador</li>
         <li>Botões de contato e estrutura para o Google</li>
         <li>Publicação após aprovação do projeto</li>
       </ul>
-      <a class="btn" href="https://www.asaas.com/000/c/h4dwnl2n95k53voy" target="_blank" rel="noopener noreferrer">Contratar e pagar com segurança</a>
+      <div class="suporte"><strong>Manutenção · R$ 79 por mês</strong><br>Consulte os serviços incluídos na manutenção mensal.<a href="#contato">Tirar dúvidas antes de contratar →</a></div><a class="btn" href="https://www.asaas.com/000/c/h4dwnl2n95k53voy" target="_blank" rel="noopener noreferrer">Pagar pelo Asaas ↗</a>
       <small>O pagamento é processado em uma página segura do Asaas. Confira os dados e o valor antes de confirmar.</small>
     </article>
   </div>
@@ -473,7 +486,7 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
       <p class="intro">Não achou a sua? Pergunte no formulário abaixo.</p>
     </div>
     <div>
-      <details><summary>Quanto custa um site?</summary><p>Depende do número de páginas e das funções. Depois de uma conversa rápida, enviamos uma proposta com o valor fechado.</p></details>
+      <details><summary>Quanto custa um site?</summary><p>A criação do site apresentado custa R$ 800. A manutenção mensal custa R$ 79. Se você precisar de recursos extras, como um sistema de agendamento, peça um orçamento personalizado.</p></details>
       <details><summary>Quanto tempo leva?</summary><p>Uma landing page é bem mais rápida que uma loja virtual. O prazo vem escrito na proposta, antes de você decidir.</p></details>
       <details><summary>Preciso ter textos e fotos prontos?</summary><p>Ajuda, mas não é obrigatório para começar. Na primeira conversa vemos o que você já tem e o que falta produzir.</p></details>
       <details><summary>O que são domínio e hospedagem?</summary><p>Domínio é o endereço do site, como suaempresa.com.br. Hospedagem é o serviço que mantém o site no ar. Explicamos os custos de cada um na proposta.</p></details>
@@ -578,8 +591,12 @@ $('#form').addEventListener('submit',e=>{
     $('#aviso').textContent = 'O número de WhatsApp ainda não foi configurado no site.';
     return;
   }
-  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`,'_blank','noopener');
-  $('#aviso').textContent = 'Mensagem pronta no WhatsApp. É só enviar.';
+  const destino = 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(texto);
+  const abrir = document.createElement('a');
+  abrir.href=destino;
+  abrir.textContent='Se o WhatsApp não abriu, toque aqui para continuar.';
+  $('#aviso').replaceChildren(abrir);
+  window.open(destino,'_blank','noopener');
 });
 
 /* ---- Tempo real de carregamento ---- */
@@ -651,5 +668,14 @@ $('#ano').textContent = new Date().getFullYear();
   });
 })();
 </script>
-</body>
+<script>
+(()=>{
+ const b=document.querySelector('#menu-toggle'), n=document.querySelector('#principal');
+ const fechar=()=>b.setAttribute('aria-expanded','false');
+ b.onclick=()=>b.setAttribute('aria-expanded',String(b.getAttribute('aria-expanded')!=='true'));
+ document.addEventListener('click',e=>{if(!b.contains(e.target))fechar()});
+ document.addEventListener('focusin',e=>{if(!n.contains(e.target)&&e.target!==b)fechar()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){fechar();b.focus()}});
+})();
+</script></body>
 </html>
