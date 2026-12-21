@@ -216,13 +216,18 @@ footer .logo{color:#fff}
 :root{--cobalto:#111;--noite:#080808;--sol:#E8E2D4;--nevoa:#F1EFE9;--texto:#111;--suave:#57544E}
 header{background:#F4F2ED;color:#111;border-bottom:1px solid #11111114}
 header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
-.hero{background:radial-gradient(ellipse at 65% 45%,#fff 0,#F4F2ED 45%,#DEDAD0 100%);color:#111;padding:0;height:calc(100vh - 72px);min-height:560px;max-height:900px;cursor:pointer}
-.hero .wrap{display:block;padding-top:9vh;pointer-events:none}
-.hero h1{text-transform:uppercase;font-size:clamp(2.6rem,6.4vw,5.6rem);line-height:.92}
+.hero{background:radial-gradient(ellipse at 65% 45%,#fff 0,#F4F2ED 45%,#DEDAD0 100%);color:#111;padding:clamp(40px,6vw,90px) 0;min-height:calc(100vh - 72px);display:grid;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(24px,3vw,48px);align-items:center}
+.hero-copy,.hero-visual{min-width:0}
+.hero-copy{position:relative;z-index:1;overflow-wrap:anywhere}
+.hero-visual{width:100%;max-width:760px;justify-self:center}
+.hero-stage{position:relative;width:100%;aspect-ratio:900/660;overflow:hidden;isolation:isolate}
+.hero .acoes .btn{max-width:100%;text-align:center}
+.hero h1{text-transform:uppercase;font-size:clamp(2.4rem,5.1vw,4.65rem);line-height:.98;text-wrap:initial}
 .hero p.lead{color:#3c3a35;max-width:32ch;margin:20px 0 26px;font-size:1.1rem}
 .hero .acoes a{pointer-events:auto}
 .liquido{position:absolute;inset:0;width:100%;height:100%}
-.forma{position:absolute;right:max(20px,calc(50% - 590px));bottom:24px;font-weight:600}
+.forma{text-align:center;margin:8px 0 0;font-weight:600;overflow-wrap:anywhere}
 .previa{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
 .sim{border:1px solid #11111118;box-shadow:0 40px 70px -40px #0006}
 .tipos button[aria-pressed="true"]{background:#111;border-color:#111}
@@ -238,8 +243,9 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
 .carga-barra b{background:#fff}
 @media(max-width:920px){
   .previa{grid-template-columns:1fr;gap:32px}
-  .hero{height:auto;min-height:760px;max-height:none}
-  .hero .wrap{padding-top:36px}
+  .hero{min-height:0;padding:40px 0 48px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:24px}
+  .hero h1{font-size:clamp(2rem,8vw,4rem)}
 }
 /* notebook e celular em 3D */
 .hero{cursor:default}
@@ -268,7 +274,7 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
 @keyframes vem{from{opacity:0;transform:translate3d(0,190px,520px)}}
 @keyframes entra{from{opacity:0;transform:translate3d(280px,-60px,520px) rotateY(75deg)}}
 .forma a{text-decoration:underline;text-underline-offset:4px}
-@media(max-width:920px){.hero{min-height:720px}}
+
 </style>
 <style>
 #menu-toggle,.carga{display:none}
@@ -283,7 +289,7 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
 #principal a:not(.btn){display:block;padding:13px 0;border-bottom:1px solid #1112}
 #principal .btn{margin-top:14px}
 }
-</style><style>@media(max-width:920px){.hero{padding-bottom:calc(min(69vw,432px) + 104px);min-height:0}.hero .acoes .btn{padding:12px 16px}.hero h1{font-size:clamp(2rem,9vw,4rem)}}</style></head>
+</style><style>@media(max-width:440px){.hero .acoes .btn{padding:12px 16px}.hero .wrap{gap:20px}.hero h1{font-size:clamp(2rem,8vw,2.6rem)}}</style></head>
 <body>
 <div class="carga" aria-hidden="true">
   <div class="nucleo">
@@ -315,27 +321,32 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
 <main id="inicio">
 
 <section class="hero">
-  <div class="cena" aria-hidden="true">
-    <div class="rig">
-      <div class="piso"></div>
-      <div class="note">
-        <div class="peca tampa"><div class="vidro"><iframe data-vista="computador" tabindex="-1" scrolling="no" title=""></iframe></div></div>
-        <div class="peca base"><div class="teclado"></div><div class="touch"></div></div>
-        <div class="peca frente"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1>Sites para<br>seu negócio</h1>
+      <p class="lead">Criamos sites em Goiânia para apresentar seus serviços e receber pedidos de orçamento pelo WhatsApp.</p>
+      <div class="acoes">
+        <a class="btn btn-sol" href="#contato">Pedir orçamento</a>
+        <a class="btn btn-linha" href="#projetos">Ver projetos</a>
       </div>
     </div>
-    <div class="peca fone"><div class="vidro"><iframe data-vista="celular" tabindex="-1" scrolling="no" title=""></iframe></div><i></i></div>
-  </div>
-  <div class="wrap">
-    <h1>Sites para<br>seu negócio</h1>
-    <p class="lead">Criamos sites em Goiânia para apresentar seus serviços e receber pedidos de orçamento pelo WhatsApp.</p>
-    <div class="acoes">
-      <a class="btn btn-sol" href="#contato">Pedir orçamento</a>
-
-      <a class="btn btn-linha" href="#projetos">Ver projetos</a>
+    <div class="hero-visual">
+      <div class="hero-stage">
+        <div class="cena" aria-hidden="true">
+          <div class="rig">
+            <div class="piso"></div>
+            <div class="note">
+              <div class="peca tampa"><div class="vidro"><iframe data-vista="computador" tabindex="-1" scrolling="no" title=""></iframe></div></div>
+              <div class="peca base"><div class="teclado"></div><div class="touch"></div></div>
+              <div class="peca frente"></div>
+            </div>
+          </div>
+          <div class="peca fone"><div class="vidro"><iframe data-vista="celular" tabindex="-1" scrolling="no" title=""></iframe></div><i></i></div>
+        </div>
+      </div>
+      <p class="forma">Na tela: <a id="forma" href="barber-club.html" target="_blank" rel="noopener">Barber Club</a></p>
     </div>
   </div>
-  <p class="forma">Na tela: <a id="forma" href="barber-club.html" target="_blank" rel="noopener">Barber Club</a></p>
 </section>
 
 <section id="previa">
@@ -610,20 +621,21 @@ $('#ano').textContent = new Date().getFullYear();
 
 /* ---- Notebook e celular em 3D ---- */
 (()=>{
-  const hero = $('.hero'), cena = $('.cena'), rig = $('.rig'), link = $('#forma');
+  const hero = $('.hero'), palco = $('.hero-stage'), cena = $('.cena'), rig = $('.rig'), link = $('#forma');
   const telas = cena.querySelectorAll('iframe');
   const sites = [['Barber Club','barber-club.html'],['Nobre Vet','nobre-vet.html']];
   const parado = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let atual = 0;
 
   function ajustar(){
-    const w = hero.clientWidth, h = hero.clientHeight, largo = innerWidth > 920;
-    const k = largo ? Math.min(w*.44/760, h*.76/540) : Math.min(w/790, .8);
-    const x = largo ? w - 760*k - Math.max(0,(w-1280)/2) - w*.015 : (w-760*k)/2;
-    const y = largo ? h - 540*k - h*.13 : h - 540*k - 72;
+    const w = palco.clientWidth, h = palco.clientHeight;
+    const k = Math.min(w/900, h/660);
+    const x = (w-760*k)/2;
+    const y = (h-540*k)/2;
     cena.style.transform = `translate(${x}px,${y}px) scale(${k})`;
   }
-  new ResizeObserver(ajustar).observe(hero);
+  new ResizeObserver(ajustar).observe(palco);
+  ajustar();
 
   function mostrar(i){
     atual = i;
