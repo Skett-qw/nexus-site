@@ -132,15 +132,26 @@ h1{font-size:clamp(2.7rem,6vw,5.1rem);font-weight:800;line-height:.98}
 /* contratação */
 .contratar{background:#F1EFE9}
 .contratar .cabecalho{max-width:760px;margin-bottom:42px}
-.plano{max-width:620px;background:#fff;border:1px solid #11111118;border-radius:24px;padding:36px;box-shadow:0 24px 55px -38px #0008}
-.plano .etiqueta{font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#57544E}
-.plano .preco{font:800 clamp(2.8rem,7vw,4.6rem)/1 var(--display);margin:14px 0 8px}
-.plano .descricao{color:var(--suave);margin-bottom:22px}
-.plano ul{list-style:none;display:grid;gap:10px;margin:22px 0 28px}
-.plano li::before{content:"✓";font-weight:800;margin-right:10px}
-.plano .btn{background:#111;color:#fff;text-align:center}
-.plano small{display:block;color:var(--suave);margin-top:14px}
-@media(max-width:600px){.plano{padding:26px 22px}}
+.planos-grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.plano{min-width:0;background:#fff;border:1px solid #11111118;border-radius:24px;padding:30px 26px;box-shadow:0 24px 55px -38px #0008;display:flex;flex-direction:column}
+.plano--destaque{border:2px solid #111;box-shadow:0 26px 55px -32px #0006}
+.plano .etiqueta{font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#57544E;margin-bottom:12px}
+.plano h3{font-size:1.65rem}
+.plano .preco{font:800 clamp(2.3rem,3.3vw,3.7rem)/1 var(--display);margin:20px 0 5px;white-space:nowrap}
+.plano .cobranca{font-size:.84rem;color:var(--suave);margin-bottom:16px}
+.plano .descricao{color:var(--suave);font-size:.98rem}
+.plano ul{list-style:none;display:grid;gap:11px;margin:25px 0 30px}
+.plano li{display:flex;align-items:baseline;gap:10px;font-size:.95rem}
+.plano li::before{content:"✓";font-weight:800;flex:none}
+.plano .plano-acoes{margin-top:auto;display:grid;gap:12px}
+.plano .btn{background:#111;color:#fff;text-align:center;width:100%;padding:12px 15px}
+.plano .pagar-link{font-size:.92rem;text-align:center;font-weight:600;text-underline-offset:3px}
+.plano small{display:block;color:var(--suave);font-size:.82rem}
+.planos-suporte{margin-top:24px;padding:20px 24px;border:1px solid #11111118;border-radius:18px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff}
+.planos-suporte p{color:var(--suave);font-size:.94rem}
+.planos-suporte a{flex:none;font-weight:600}
+@media(max-width:960px){.planos-grade{grid-template-columns:1fr;max-width:680px;margin-inline:auto}.plano{padding:30px}.plano .preco{font-size:clamp(2.7rem,7vw,3.7rem)}}
+@media(max-width:600px){.plano{padding:25px 22px}.planos-suporte{display:grid;gap:12px;padding:20px}.plano h3{font-size:1.5rem}}
 
 /* dúvidas */
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
@@ -482,22 +493,71 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
 <section class="contratar" id="contratar">
   <div class="wrap">
     <div class="cabecalho">
-      <h2>Quanto custa o seu site?</h2>
-      <p class="intro">Tenha um site profissional para apresentar sua empresa, destacar seus serviços e facilitar o contato com seus clientes.</p>
+      <h2>Escolha o plano ideal para sua empresa.</h2>
+      <p class="intro">Três opções de criação de sites. O escopo, o prazo e eventuais recursos adicionais são definidos na proposta antes da contratação.</p>
     </div>
-    <article class="plano">
-      <p class="etiqueta">Criação de site</p>
-      <p class="preco">R$ 800,00</p>
-      <p class="descricao">Valor da criação conforme a proposta. Antes de pagar, confirme com a Nexus o que está incluído e o prazo de entrega.</p>
-      <ul>
-        <li>Design personalizado para sua empresa</li>
-        <li>Versão adaptada para celular e computador</li>
-        <li>Botões de contato e estrutura para o Google</li>
-        <li>Publicação após aprovação do projeto</li>
-      </ul>
-      <div class="suporte"><strong>Manutenção · R$ 79 por mês</strong><br>Consulte os serviços incluídos na manutenção mensal.<a href="#contato">Tirar dúvidas antes de contratar →</a></div><a class="btn" href="https://www.asaas.com/000/c/h4dwnl2n95k53voy" target="_blank" rel="noopener noreferrer">Pagar pelo Asaas ↗</a>
-      <small>O pagamento é processado em uma página segura do Asaas. Confira os dados e o valor antes de confirmar.</small>
-    </article>
+    <div class="planos-grade">
+      <article class="plano">
+        <p class="etiqueta">Site institucional</p>
+        <h3>Essencial</h3>
+        <p class="preco">R$ 800</p>
+        <p class="cobranca">Valor de criação</p>
+        <p class="descricao">Para empresas que precisam começar a ter presença profissional na internet.</p>
+        <ul>
+          <li>Design personalizado</li>
+          <li>Versão para celular e computador</li>
+          <li>Apresentação de serviços e contato via WhatsApp</li>
+          <li>Configuração básica para mecanismos de busca</li>
+          <li>Publicação após aprovação</li>
+        </ul>
+        <div class="plano-acoes">
+          <a class="btn" href="https://wa.me/5562993255418?text=Ol%C3%A1%2C%20Nexus%20Digital!%20Tenho%20interesse%20no%20plano%20Essencial%20(R%24%20800).%20Gostaria%20de%20conversar%20sobre%20o%20projeto%20e%20receber%20uma%20proposta." target="_blank" rel="noopener noreferrer">Contratar Essencial pelo WhatsApp</a>
+          <a class="pagar-link" href="https://www.asaas.com/000/c/h4dwnl2n95k53voy" target="_blank" rel="noopener noreferrer">Já recebeu sua proposta? Pagar R$ 800 pelo Asaas ↗</a>
+          <small>Confirme o escopo e confira o valor no Asaas antes de pagar.</small>
+        </div>
+      </article>
+      <article class="plano plano--destaque">
+        <p class="etiqueta">Site com mais recursos</p>
+        <h3>Profissional</h3>
+        <p class="preco">R$ 1.490</p>
+        <p class="cobranca">Valor de criação</p>
+        <p class="descricao">Para negócios que querem uma apresentação mais completa e interativa.</p>
+        <ul>
+          <li>Tudo do plano Essencial</li>
+          <li>Seções adicionais e galeria personalizada</li>
+          <li>Animações e recursos interativos</li>
+          <li>Integração de formulários com WhatsApp</li>
+          <li>Otimização de desempenho e SEO</li>
+        </ul>
+        <div class="plano-acoes">
+          <a class="btn" href="https://wa.me/5562993255418?text=Ol%C3%A1%2C%20Nexus%20Digital!%20Tenho%20interesse%20no%20plano%20Profissional%20(R%24%201.490).%20Gostaria%20de%20conversar%20sobre%20o%20projeto%20e%20receber%20uma%20proposta." target="_blank" rel="noopener noreferrer">Contratar Profissional pelo WhatsApp</a>
+        </div>
+      </article>
+      <article class="plano">
+        <p class="etiqueta">Experiência digital avançada</p>
+        <h3>Premium</h3>
+        <p class="preco">R$ 2.490</p>
+        <p class="cobranca">Valor de criação</p>
+        <p class="descricao">Para marcas que desejam se destacar com uma experiência digital diferenciada.</p>
+        <ul>
+          <li>Tudo do plano Profissional</li>
+          <li>Experiências 3D ou interações avançadas conforme escopo</li>
+          <li>Layout personalizado com foco na experiência do visitante</li>
+          <li>Otimização técnica de desempenho e SEO</li>
+          <li>Testes em celulares e computadores</li>
+        </ul>
+        <div class="plano-acoes">
+          <a class="btn" href="https://wa.me/5562993255418?text=Ol%C3%A1%2C%20Nexus%20Digital!%20Tenho%20interesse%20no%20plano%20Premium%20(R%24%202.490).%20Gostaria%20de%20conversar%20sobre%20o%20projeto%20e%20receber%20uma%20proposta." target="_blank" rel="noopener noreferrer">Contratar Premium pelo WhatsApp</a>
+        </div>
+      </article>
+    </div>
+    <div class="planos-suporte">
+      <div>
+        <strong>Manutenção · R$ 79 por mês (opcional)</strong>
+        <p>Consulte os serviços incluídos. Domínio, hospedagem, sistemas personalizados e integrações extras são avaliados na proposta.</p>
+      </div>
+      <a href="#contato">Tirar dúvidas →</a>
+    </div>
   </div>
 </section>
 
@@ -508,7 +568,7 @@ header .btn-sol,.hero .btn-sol,.sim .btn-sol{background:#111;color:#fff}
       <p class="intro">Não achou a sua? Pergunte no formulário abaixo.</p>
     </div>
     <div>
-      <details><summary>Quanto custa um site?</summary><p>A criação do site apresentado custa R$ 800. A manutenção mensal custa R$ 79. Se você precisar de recursos extras, como um sistema de agendamento, peça um orçamento personalizado.</p></details>
+      <details><summary>Quanto custa um site?</summary><p>O plano Essencial custa R$ 800, o Profissional R$ 1.490 e o Premium R$ 2.490. A manutenção opcional custa R$ 79 por mês. Recursos extras, sistemas de agendamento e integrações personalizados são avaliados na proposta.</p></details>
       <details><summary>Quanto tempo leva?</summary><p>Uma landing page é bem mais rápida que uma loja virtual. O prazo vem escrito na proposta, antes de você decidir.</p></details>
       <details><summary>Preciso ter textos e fotos prontos?</summary><p>Ajuda, mas não é obrigatório para começar. Na primeira conversa vemos o que você já tem e o que falta produzir.</p></details>
       <details><summary>O que são domínio e hospedagem?</summary><p>Domínio é o endereço do site, como suaempresa.com.br. Hospedagem é o serviço que mantém o site no ar. Explicamos os custos de cada um na proposta.</p></details>
