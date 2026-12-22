@@ -1,0 +1,347 @@
+[
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_first_molar.glb",
+    "titulo": "Mandibular First Molar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-first-molar-e1c919d6603846eca873154eeededdd6",
+    "sha256": "a87f179641a2d28fcf5f8fc11ba086a320cb493ef4443d5fc5379646b79b92bb",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_first_premolar.glb",
+    "titulo": "Mandibular First Premolar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-first-premolar-935637a703dc49eb9eeec9b15a8a5c4c",
+    "sha256": "9077fed0168f8b9178f00bc5a53a6bb4a93655713c9e3ca96088fa3d2b702b35",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_left_canine.glb",
+    "titulo": "Mandibular Left Canine",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-left-canine-1082011ab5aa46bb96b2af6a02a4ec0c",
+    "sha256": "ffca07f6b7ef7ac2fb6eb28375eeb3f0436446f5627a79f2ddfe3a881e7f30a9",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_left_central_incisor.glb",
+    "titulo": "Mandibular Left Central Incisor",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-left-central-incisor-90dcbf474e5a4d97b8783b7eb2b9c4b7",
+    "sha256": "742949085b592e5d5ef8a1cedb5c05129c1ad57ca17cc01512326004ba7a28a3",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_left_lateral_incisor.glb",
+    "titulo": "Mandibular Left Lateral Incisor",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-left-lateral-incisor-00fa4f74e10b4769830bf60469c65e27",
+    "sha256": "a9542b2d95eb0d0eeb5e011f3f82d77cef8df74ddcbf0c2065e453a034849168",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_left_second_premolar.glb",
+    "titulo": "Mandibular Left Second Premolar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-left-second-premolar-fe59fe04725446479bc1115bb12d0ad8",
+    "sha256": "987e429535a89420b52901d863c41b3af565e2b722f67e9172150b7f70221340",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_second_molar.glb",
+    "titulo": "Mandibular Second Molar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-second-molar-b77dcbc5052e4740b87cdb1964649742",
+    "sha256": "fdfbfe8db7c44d356cea9f3b0f539b7a90e577b3f44ab6692146d4c16da32578",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/mandibular_third_molar.glb",
+    "titulo": "Mandibular Third Molar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/mandibular-third-molar-561bb06b3b084b84978163906de1c2b5",
+    "sha256": "92d259c598032c608d4794f7c10339aed6788a2fd5df47dfc30ec577fc433d5b",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/extras/maxilla_and_palatine.glb",
+    "titulo": "Maxilla and Palatine",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxilla-and-palatine-15695c339e1743ae982879462280687b",
+    "sha256": "e383f39f7f93e73db50bbe630ac73b2bb2e2652ea315423e52d06f5a9ddbe0f7",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_canine.glb",
+    "titulo": "Maxillary Canine",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-canine-bd930c9b9da14f2a9a8c9b130b0e08a2",
+    "sha256": "6227434dd3f63bbbc5851f72d136e073e742722fdb13babd027b405d9363e7e0",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_first_molar.glb",
+    "titulo": "Maxillary First Molar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-first-molar-e719a474ef7e4bd7abec508f85f1e984",
+    "sha256": "848cba41c9f363cc1702e7de345515f485b0621c8113bcf99cf36da83cfae39c",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/extras/maxillary_first_molar_with_cusp_of_carabelli.glb",
+    "titulo": "Maxillary First Molar with Cusp of Carabelli",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-first-molar-with-cusp-of-carabelli-9117c7a9bf0848f29bc4e85931697e7b",
+    "sha256": "9668150c80178e3fc31a8e76f084b91e52441c8405db80184208b4522d28f2b8",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/extras/maxillary_first_molar_with_two_root_canals.glb",
+    "titulo": "Maxillary First Molar with Two Root Canals",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-first-molar-with-two-root-canals-9481d0b5150b44f2bfbbb53b688cdf87",
+    "sha256": "7537ddbd7debc4b4da976b4833a51321a3d8854c1e4293e2cead6f13025f6627",
+    "extensoes": [
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_first_premolar.glb",
+    "titulo": "Maxillary First Premolar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-first-premolar-f9b48a29d34f4923b683433f030c5c70",
+    "sha256": "4e4c8911ee0150e53ddd3309b4f2e8cb1082973aa3727a596cf3953c99e7c6d3",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_lateral_incisor.glb",
+    "titulo": "Maxillary Lateral Incisor",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-lateral-incisor-5e89ddbfc6454e2e8e09c645574b8932",
+    "sha256": "f55de47849a091403f815be343b0fbf66c8ab142f58f1f1e3a42236613c48d05",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_left_central_incisor.glb",
+    "titulo": "Maxillary Left Central Incisor",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-left-central-incisor-c8a7c2d9280d4c92bc651cfa1459866a",
+    "sha256": "8f67431f65c4c1bd1729ea69f692cf8bb58f0d44dc57ef93bf6761a3368c1b73",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_second_molar.glb",
+    "titulo": "Maxillary Second Molar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-second-molar-e035713849d1438791306e25235ac452",
+    "sha256": "436d5821732ad49f8f6de41f6692686026dd18d66cb0b28329db9b66c01b0a6f",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_second_premolar.glb",
+    "titulo": "Maxillary Second Premolar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-second-premolar-69f3142830064588b000b04bea0ee09f",
+    "sha256": "a46f83881aa0698d7141ed9261dd0d67fd7a3ab26937bb5baa30e7308f0949e6",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/permanentes/maxillary_third_molar.glb",
+    "titulo": "Maxillary Third Molar",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/maxillary-third-molar-1b3c50ded70c4b6297d4526a733a9cf1",
+    "sha256": "4b7f6e8606e355f2a1bb0232be5b4031b90b0919888af0988989be368c39f9fd",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_lower_left_canine_fdi_73.glb",
+    "titulo": "Primary lower left canine (FDI 73)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-lower-left-canine-fdi-73-7af5b4caf60f4453a4142b6845b9d898",
+    "sha256": "cb8526df863303b7cf503ff42a57c711b8d27cce42b9ce65b383a7b4e4e815a1",
+    "extensoes": [
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_lower_left_central_incisor_fdi_71.glb",
+    "titulo": "Primary lower left central incisor (FDI 71)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-lower-left-central-incisor-fdi-71-14f64de96c2b40bebaceb04ff582686f",
+    "sha256": "6f4cfb7fd1572a6434a2c1e50ea70e26a684112a94f09b48d028a36e68d24f83",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_lower_left_first_molar_fdi_74.glb",
+    "titulo": "Primary lower left first molar (FDI 74)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-lower-left-first-molar-fdi-74-4b693b87f0504c5c8b507bf4b9360ad0",
+    "sha256": "af7b3d3458b2bf46b1663cc7a10b6a84a4951ff108bc1fe10879de0e6038ba31",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_lower_left_lateral_incisor_fdi_72.glb",
+    "titulo": "Primary lower left lateral Incisor (FDI 72)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-lower-left-lateral-incisor-fdi-72-5db37732979d42858a63835c448ae938",
+    "sha256": "fb0f884b52ec5274c0460ea015ed582854b456f032530973ff7a9d16d5b59997",
+    "extensoes": [
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_lower_left_second_molar_fdi_75.glb",
+    "titulo": "Primary lower left second molar (FDI 75)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-lower-left-second-molar-fdi-75-3499c29351e94e96b7b5983ab4bc1a23",
+    "sha256": "310c81684735d07f4c1a8927e265fb981044f987abff5f4d072c10b12c9a9b6d",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_upper_left_canine_fdi_63.glb",
+    "titulo": "Primary upper left canine (FDI 63)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-upper-left-canine-fdi-63-905b91b732504abc8e0923c70cbe7efa",
+    "sha256": "255dbf384d1f349396905ad817c9031f9a25fa06481ff654c140a3ac683e5245",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_upper_left_central_incisor_fdi_61.glb",
+    "titulo": "Primary upper left central incisor (FDI 61)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-upper-left-central-incisor-fdi-61-608b92d539504e7c849b0bb5096301a1",
+    "sha256": "bd74f9df07b2ef05f069004eaf237812c4437747a03d6d408a1cb5dd12232abb",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_upper_left_first_molar_fdi_64.glb",
+    "titulo": "Primary upper left first molar (FDI 64)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-upper-left-first-molar-fdi-64-3a097dbbf59b45e380452cc473c1136f",
+    "sha256": "958b8d9a4a0c0f8a0057aff0d1e2e1c813af709a81f7c5625c9000bca3082523",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_upper_left_lateral_incisor_fdi_62.glb",
+    "titulo": "Primary upper left lateral incisor (FDI 62)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-upper-left-lateral-incisor-fdi-62-81ff650c0fe14c308c13fc3b4ffd7dc5",
+    "sha256": "58f1aaf0c7bc20be55065cef029b381d1db58aa81b3cd76766209141a31c57bf",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  },
+  {
+    "arquivo": "public/models/dundee/deciduos/primary_upper_left_second_molar_fdi_65.glb",
+    "titulo": "Primary upper left second molar (FDI 65)",
+    "autor": "University of Dundee, School of Dentistry (https://sketchfab.com/DundeeDental)",
+    "licenca": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "fonte_original": "https://sketchfab.com/3d-models/primary-upper-left-second-molar-fdi-65-2a1f94a0b3c14ffea25adba6c4ad0c21",
+    "sha256": "b54fe26f7852a0e175d2a902444b8da3894fbfdbc65ca83eb77df26d54e8e8ef",
+    "extensoes": [
+      "EXT_texture_webp",
+      "KHR_draco_mesh_compression"
+    ]
+  }
+]
