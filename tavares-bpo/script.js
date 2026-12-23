@@ -9,14 +9,17 @@ const form=document.getElementById('contact-form');
 const result=document.getElementById('message-result');
 const draft=document.getElementById('draft');
 const feedback=document.getElementById('feedback');
+const waDraft=document.getElementById('wa-draft');
+const waBase='https://wa.me/5562992371883?text=';
 form.addEventListener('submit',e=>{
  e.preventDefault();
  const data=new FormData(form);const name=data.get('name').trim();const company=data.get('company').trim();const need=data.get('need');
  if(!name||!company){feedback.textContent='Preencha seu nome e o nome da empresa.';return;}
  draft.value='Olá, Tavares BPO! Meu nome é '+name+' e represento a empresa '+company+'. Tenho interesse em: '+need+'. Gostaria de saber mais sobre o atendimento e as soluções disponíveis. Podemos conversar?';
+ waDraft.href=waBase+encodeURIComponent(draft.value);
  result.hidden=false;feedback.textContent='';draft.focus();draft.select();
 });
 form.addEventListener('input',()=>{result.hidden=true;feedback.textContent='';});
 document.getElementById('copy').addEventListener('click',async()=>{
- try{await navigator.clipboard.writeText(draft.value);feedback.textContent='Mensagem copiada. Abra o Instagram e cole no Direct.';}catch{draft.select();feedback.textContent='Selecione e copie a mensagem manualmente.';}
+ try{await navigator.clipboard.writeText(draft.value);feedback.textContent='Mensagem copiada. Abra o WhatsApp e cole na conversa.';}catch{draft.select();feedback.textContent='Selecione e copie a mensagem manualmente.';}
 });
